@@ -1,0 +1,7 @@
+# Never commit secrets
+*.token
+*.pem
+.env
+hec_token*
+# Local splunk / docker artifacts
+*.log
