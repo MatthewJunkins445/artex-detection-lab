@@ -1,6 +1,6 @@
 # Artex Detection Lab
 
-A self-contained, air-gapped lab for **analyzing agentic AI attack behavior and building
+A self-contained lab for **analyzing agentic AI attack behavior and building
 detections against it**. It uses the [ArtexPot](https://github.com/NebuSec/ArtexPot) honeypot
 to generate attacker-side telemetry modeled on the **Artex** autonomous AI penetration-testing
 framework, ships that telemetry into **Splunk**, and raises MITRE ATT&CK–mapped detections.
