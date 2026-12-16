@@ -28,7 +28,7 @@ to attract and trap such an agent, then builds the detection logic a SOC would u
 ## Architecture
 
 ```
-┌─────────────────────────────────────────────────────────────┐
+┌──────────────────────────────────────────────────────────────┐
 │  Isolated VM (Ubuntu, VMware, host-only network — no egress) │
 │                                                              │
 │   ┌──────────────┐   sessions.jsonl   ┌─────────────────┐    │
@@ -42,7 +42,7 @@ to attract and trap such an agent, then builds the detection logic a SOC would u
 │                                       │  index=artexpot │    │
 │                                       │  + detections   │    │
 │                                       └─────────────────┘    │
-└─────────────────────────────────────────────────────────────┘
+└──────────────────────────────────────────────────────────────┘
 ```
 
 **Components**
