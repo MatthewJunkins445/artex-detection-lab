@@ -153,7 +153,6 @@ index=artexpot sourcetype=artexpot:sessions (state="auto-ran" OR 'proof.matched'
 ---
 
 ## Notes & limitations
-- Entirely offline; all services bind to localhost / the Docker bridge.
 - ArtexPot's stand-in agent is a stand-in for agentic behavior, not the live Artex framework.
 - Detections are tuned against lab telemetry and would need validation against real traffic.
 
